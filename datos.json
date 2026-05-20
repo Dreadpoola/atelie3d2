@@ -1,0 +1,10 @@
+{
+  "config": {
+    "meta": 20000,
+    "recaudado_base": 6800,
+    "email_from": "",
+    "email_pass": "",
+    "email_host": "smtp.gmail.com"
+  },
+  "inversores": []
+}

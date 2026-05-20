@@ -1,0 +1,4 @@
+
+  Atelie 3D corriendo en http://localhost:3000
+  Panel admin: http://localhost:3000/admin.html
+

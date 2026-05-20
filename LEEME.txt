@@ -1,0 +1,35 @@
+ATELIE 3D - Crowdfunding de joyeria
+=====================================
+
+INSTALACION (solo la primera vez)
+-----------------------------------
+1. Instala Node.js desde https://nodejs.org
+   -> Elige "LTS" -> instala con opciones por defecto
+
+2. Doble clic en INICIAR.bat
+   -> Se instalan las dependencias automaticamente
+   -> Se abre el navegador con la app
+
+USO DIARIO
+-----------
+-> Doble clic en INICIAR.bat
+-> App: http://localhost:3000
+-> Admin: http://localhost:3000/admin.html
+
+ARCHIVOS IMPORTANTES
+---------------------
+INICIAR.bat   -> Arranca la app (doble clic aqui)
+server.js     -> Backend (no modificar)
+datos.json    -> Base de datos (se crea sola al primer uso)
+public/       -> Paginas web
+
+CONFIGURAR EMAILS (opcional)
+------------------------------
+1. Ir a http://localhost:3000/admin.html
+2. Seccion "Configuracion"
+3. Para Gmail:
+   a. Ir a myaccount.google.com -> Seguridad
+   b. Activar "Contrasenas de aplicacion"
+   c. Crear una para "Correo"
+   d. Pegar esa contrasena en el panel admin
+4. Guardar
